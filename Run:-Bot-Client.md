@@ -1,4 +1,4 @@
-## Client Application
+## Client AI Application
 
 Here are the run configurations used to run the client AI application:
 
