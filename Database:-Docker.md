@@ -20,11 +20,28 @@ Build the image:
 
 Create and run the container:
 
-`docker run --name jungle_db -p 5432:5432 -e POSTGRES_USER='jungle' -e POSTGRES_PASSWORD='45v*b1*kGZPo5TR%D!9@caL0%rIjjpBZ' --restart unless-stopped jungle_db`
+```
+docker run \
+--name jungle_db \
+-p 5432:5432 \
+-e POSTGRES_USER='jungle' \
+-e POSTGRES_PASSWORD='45v*b1*kGZPo5TR%D!9@caL0%rIjjpBZ' \
+--restart unless-stopped \
+jungle_db
+```
 
 And the following will run the container in detached mode (so it doesn't block your console):
 
-`docker run -d --name jungle_db -p 5432:5432 -e POSTGRES_USER='jungle' -e POSTGRES_PASSWORD='45v*b1*kGZPo5TR%D!9@caL0%rIjjpBZ' --restart unless-stopped jungle_db`
+```
+docker run \
+-d \
+--name jungle_db \
+-p 5432:5432 \
+-e POSTGRES_USER='jungle' \
+-e POSTGRES_PASSWORD='45v*b1*kGZPo5TR%D!9@caL0%rIjjpBZ' \
+--restart unless-stopped \
+jungle_db
+```
 
 To stop the container if running in the background:
 
