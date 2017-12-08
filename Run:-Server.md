@@ -1,4 +1,4 @@
-## Client Application
+## Server Application
 
 Here are the run configurations used to run the server application:
 
