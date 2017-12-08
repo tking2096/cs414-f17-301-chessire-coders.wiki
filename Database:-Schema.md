@@ -1,4 +1,4 @@
-This is the current database schema:
+This is the current database schema (targeted at PostgreSQL):
 
 ```sql
 DROP SCHEMA public CASCADE;
