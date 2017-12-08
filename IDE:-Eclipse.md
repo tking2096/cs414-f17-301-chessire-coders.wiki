@@ -3,7 +3,7 @@
 
 ## Import the project into the Eclipse Workspace
 
-1. In Eclipse, go to `File` -> `Import`
-2. Select `Maven` -> `Existing Maven Projects`
+1. In Eclipse, go to `File` > `Import`
+2. Select `Maven` > `Existing Maven Projects`
 3. Browse to the directory where you cloned the repository.
 4. Click `Finish`
