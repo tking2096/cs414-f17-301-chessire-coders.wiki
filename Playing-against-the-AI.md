@@ -1,2 +1,1 @@
-## Playing against the AI
-
+Hello World
