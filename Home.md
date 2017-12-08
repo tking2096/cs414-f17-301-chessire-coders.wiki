@@ -12,6 +12,7 @@ Welcome to the cs414-f17-301-chessire-coders wiki!
 - [Set up database using Docker and PostgreSQL](https://github.com/tking2096/cs414-f17-301-chessire-coders/wiki/Database:-Docker)
 - [Set up database using H2](https://github.com/tking2096/cs414-f17-301-chessire-coders/wiki/Database:-H2)
 - [Set up database using another DBMS](https://github.com/tking2096/cs414-f17-301-chessire-coders/wiki/Database:-Other)
+- [The database schema](https://github.com/tking2096/cs414-f17-301-chessire-coders/wiki/Database:-Schema)
 
 ### Running Project
 
